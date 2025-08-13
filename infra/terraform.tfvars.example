@@ -1,0 +1,14 @@
+project = "keycloak"
+environment = "development"
+region = "us-east-1"
+parent_domain = "YOUR_PARENT_ZONE.example.com"
+vpc_cidr = "10.1.0.0/16"
+
+# Database
+db_name = "keycloak_database"
+db_username = "keycloak_admin"
+db_password = "REPLACE_ME"
+
+# Keycloak admin
+keycloak_admin_username = "keycloak_admin"
+keycloak_admin_password = "REPLACE_ME"

@@ -1,0 +1,20 @@
+# Terraform
+**/.terraform/
+.terraform.lock.hcl
+**/.terraform.tfstate*
+*.tfstate
+*.tfstate.backup
+crash.log
+
+# Vars and secrets
+infra/terraform.tfvars
+infra/terraform.tfvars.json
+
+# Node/npm
+node_modules/
+
+# Python
+__pycache__/
+
+# OS files
+.DS_Store
